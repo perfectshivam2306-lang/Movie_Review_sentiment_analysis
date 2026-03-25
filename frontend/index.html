@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Review Sentiment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Movie Review Sentiment Analyzer</h1>
+    
+    <textarea id="review-input" rows="4" placeholder="Enter your movie review here..."></textarea>
+    <button id="predict-btn">Predict Sentiment</button>
+    
+    <div class="result" id="result"></div>
+
+    <div class="confidence-container">
+        <div class="confidence-bar">
+            <span>Positive</span>
+            <div class="bar-bg">
+                <div class="bar-fill" id="positive-fill">0%</div>
+            </div>
+        </div>
+
+        <div class="confidence-bar">
+            <span>Negative</span>
+            <div class="bar-bg">
+                <div class="bar-fill" id="negative-fill">0%</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
